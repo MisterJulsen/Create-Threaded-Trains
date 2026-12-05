@@ -10,7 +10,8 @@
     "GlobalRailwayManagerAccessor",
     "TrainMixin",
     "CommonEventsMixin",
-    "MinecraftServerMixin"
+    "MinecraftServerMixin",
+    "EdgePointStorageMixin"
   ],
   "injectors": {
     "defaultRequire": 1
